@@ -9,8 +9,17 @@
  */
 
 const findMax = (numbers) => {
- //write your code here
+    let max = numbers[0]
+    let index = numbers[0];
+    for (let i = 1; i < numbers.length; i++) {
+        if (numbers[i] > max) {
+            max = numbers[i]
+            index = [i]
+        };
+    };
+    return `${max}, Index:${index}`
 };
+console.log(findMax([3, 7, 2, 9, 1]))
 
 // Export the function for testing
 module.exports = { findMax };
